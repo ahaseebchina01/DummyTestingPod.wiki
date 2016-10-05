@@ -4,4 +4,4 @@ First Image
 
 This is the second image and used for the demo
 
-![](https://github.com/ahaseebchina01/DummyTestingPod/blob/master/Images/IMG_0649.jpg)
+![](https://www.predict.io/GitHub/PredictIOEventsFlow.png)
